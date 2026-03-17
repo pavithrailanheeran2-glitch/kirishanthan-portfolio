@@ -1,0 +1,222 @@
+/* 🔥 THEME VARIABLES */
+:root {
+  --bg-color: #0b1220;
+  --text-color: white;
+  --card-bg: rgba(255,255,255,0.05);
+  --nav-bg: rgba(0,0,0,0.6);
+  --accent: #38bdf8;
+}
+
+/* 🌞 LIGHT MODE */
+.light-mode {
+  --bg-color: #f5f5f5;
+  --text-color: #111;
+  --card-bg: rgba(0,0,0,0.05);
+  --nav-bg: rgba(255,255,255,0.7);
+}
+
+/* 🔥 RESET */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--text-color);
+  background: var(--bg-color);
+  overflow-x: hidden;
+  transition: all 0.3s ease; /* 🔥 smooth mode switch */
+}
+
+/* 🔥 PARTICLE BACKGROUND */
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+/* 🔥 NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: var(--nav-bg);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+/* LOGO */
+nav h2 {
+  color: var(--accent);
+  font-size: 22px;
+  margin: 0;
+}
+
+/* MENU */
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+nav ul li {
+  display: flex;
+  align-items: center;
+}
+
+/* LINKS */
+nav a {
+  color: var(--text-color);
+  text-decoration: none;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* 🔥 BUTTON */
+.btn {
+  background: var(--accent);
+  padding: 6px 14px;
+  border-radius: 20px;
+  color: black;
+  font-weight: bold;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* 🔥 HERO */
+.hero {
+  text-align: center;
+  padding-top: 150px;
+}
+
+.profile {
+  width: 150px;
+  border-radius: 50%;
+  border: 3px solid var(--accent);
+  box-shadow: 0 0 20px var(--accent);
+}
+
+/* 🔥 HEADINGS */
+h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: var(--accent);
+  position: relative;
+}
+
+h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: var(--accent);
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 5px;
+}
+
+/* 🔥 GLASS CARD */
+.card {
+  background: var(--card-bg);
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  max-width: 1000px;
+  transition: all 0.3s ease;
+}
+
+/* 🔥 EXPERIENCE */
+#experience {
+  background: var(--card-bg);
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  max-width: 1000px;
+  transition: all 0.3s ease;
+}
+
+/* 🔥 TIMELINE */
+.timeline {
+  border-left: 2px solid var(--accent);
+  padding-left: 20px;
+}
+
+.timeline-item {
+  margin-bottom: 30px;
+  position: relative;
+}
+
+/* DOT */
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -30px;
+  top: 5px;
+  width: 12px;
+  height: 12px;
+  background: var(--accent);
+  border-radius: 50%;
+  box-shadow: 0 0 10px var(--accent);
+}
+
+/* TEXT CENTER */
+.center {
+  text-align: center;
+}
+
+/* 🔥 MOBILE */
+@media(max-width:768px){
+
+  nav {
+    padding: 10px 15px;
+  }
+
+  nav h2 {
+    font-size: 16px;
+  }
+
+  nav ul {
+    gap: 8px;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .btn {
+    padding: 4px 8px;
+    font-size: 11px;
+  }
+
+  .hero {
+    padding-top: 120px;
+  }
+
+  .profile {
+    width: 100px;
+  }
+
+  .card, #experience {
+    margin: 15px;
+    padding: 15px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
